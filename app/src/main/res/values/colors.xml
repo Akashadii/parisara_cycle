@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="green_primary">#FF2E7D32</color>
+    <color name="green_secondary">#FF66BB6A</color>
+    <color name="green_tertiary">#FFA5D6A7</color>
+    <color name="green_background">#FFF1F8E9</color>
+    <color name="green_surface">#FFFFFFFF</color>
+    <color name="green_on_primary">#FFFFFFFF</color>
+    <color name="error_red">#FFB00020</color>
+    <color name="text_primary">#FF212121</color>
+    <color name="text_secondary">#FF757575</color>
+
+    <color name="pothole_red">#FFE53935</color>
+    <color name="intersection_orange">#FFFF6F00</color>
+    <color name="blockage_yellow">#FFFDD835</color>
+    <color name="broken_path_purple">#FF8E24AA</color>
+
+    <color name="buddy_blue">#FF1976D2</color>
+    <color name="safe_route_green">#FF2E7D32</color>
+    <color name="alternate_route_gray">#FFB0BEC5</color>
+</resources>
